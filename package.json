@@ -1,0 +1,28 @@
+{
+    "name": "structure-maker",
+    "version": "1.0.7",
+    "description": "Generate a folder structure with tech-specific icons",
+    "keywords": [
+        "directory-tree",
+        "folder-structure",
+        "file-explorer",
+        "project-visualization",
+        "markdown-generator",
+        "documentation-tool",
+        "dev-utility",
+        "file-system-scanner"
+      ],
+    "main": "generateFolderStructure.js",
+    "bin": {
+      "structure-maker": "./generateFolderStructure.js"
+    },
+    "scripts": {
+      "start": "node generateFolderStructure.js"
+    },
+    "dependencies": {
+      "chalk": "^5.3.0",
+      "minimist": "^1.2.8"
+    },
+    "author": "Chauhan yuvraj",
+    "license": "ISC"
+  }
